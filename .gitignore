@@ -1,0 +1,8 @@
+.venv/
+.ipynb_checkpoints/
+logs/
+*.weights.h5
+*.keras
+WDBC(1).csv
+logs_lab*.txt
+*.pdf
